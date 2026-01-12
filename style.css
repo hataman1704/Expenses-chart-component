@@ -132,7 +132,6 @@ li {
     
 }
 
-
 .chart {
     width: 70%;
     height: var(--chart__height);
@@ -221,6 +220,11 @@ li {
 
     .section__spending {
         font-size: 30px;
+    }
+
+    /* <!-- Charts --> - PC */
+    .chart__top {
+        font-size: 16px;
     }
 
     /* <!-- Total in month --> - PC */

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./style.css">
+  <title>Frontend Mentor | Expenses chart component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <main id="main">
+    <!-- Header -->
+    <header class="main__header">
+      <div class="header__content">
+        <span class="header__balance">My balance</span>
+        <span class="header__number">$921.48</span> 
+      </div> 
+      <div class="header__img">
+        <img src="./images/logo.svg" alt="logo">
+      </div>
+    </header>
+
+    <!-- Section -->
+    <section class="main__section">
+        <h3 class="section__spending">Spending - Last 7 days</h3>
+
+        <!-- Charts -->
+        <div class="section__charts">
+          
+        
+        </div>
+
+        <!-- Line -->
+         <div class="section__line"></div>
+
+        <!-- Total in month -->
+        <div class="section__total">
+          <div class="total__left">
+            <span class="total__label">Total this month</span>
+            <span class="total__price">$478.33</span>
+          </div>
+          <div class="total__right">
+            <span class="total__percent">+2.4%</span>
+            <span class="total__sub-label">from last month</span>
+          </div>
+        </div>
+    </section>
+  </main>
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Hataman</a>.
+  </div>
+  <script src="./javascript.js"></script>
+</body>
+</html>

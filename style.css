@@ -1,0 +1,235 @@
+
+/* Declare color variable - Global */
+:root {
+    
+    /* ### Primary */
+
+    --Red_500: hsl(10, 79%, 65%);
+    --Blue_300: hsl(186, 34%, 65%);
+
+    /* ### Neutral */
+
+    --Brown_950: hsl(25, 47%, 15%);
+    --Brown_400: hsl(28, 10%, 53%);
+    --Red_100: hsl(26, 66%, 93%);
+}
+
+/* Fonts - Global */
+@font-face {
+    font-family: 'DM-Sans';
+    src: url("./fonts/DM_Sans/DMSans-VariableFont_opsz\,wght.ttf") format('truetype');
+    font-weight: 400 700;
+    font-display: swap;
+}
+/* Reset browser default parameters */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    width: 100vw;
+    font-family: DM-Sans;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+li {
+    list-style: none;
+}
+
+#main {
+    width: 374px;
+    padding: 16px;
+    background-color: var(--Red_100);
+    display: flex;
+    flex-direction: column;
+}
+
+/* <!-- Header --> - Global */
+.main__header {
+    margin-top: 64px;
+    padding: 20px;
+    width: 100%;
+    height: 98px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    background-color: var(--Red_500);
+    border-radius: 12px;
+}
+
+.header__content {
+    display: flex;
+    flex-direction: column;
+}
+
+.header__balance {
+    font-size: 16px;
+}
+
+.header__number {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* <!-- Section --> - Global */
+.main__section {
+    margin: 16px 0 64px 0;
+    padding: 20px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+.section__spending {
+    font-size: 24px;
+    color: var(--Brown_950);
+}
+
+/* <!-- Charts --> - Global */
+.section__charts {
+    margin-top: 50px;
+    height: 250px;
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    text-align: center;
+}
+
+.section__chart__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+.chart__top {
+    width: 100%;
+    height: 40px;
+    margin-bottom: 8px;
+    color: white;
+    white-space: nowrap;
+    overflow: hidden;
+    background-color: var(--Brown_950);
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 6px;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.day {
+    color: var(--Brown_400);
+    font-size: 12px;
+    margin-top: 12px;
+    
+}
+
+
+.chart {
+    width: 70%;
+    height: var(--chart__height);
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.section__chart__item:has(.chart:hover) .chart__top {
+    display: flex;
+}
+
+
+/*<!-- Total in month --> - Global */
+.section__line {
+    display: block;
+    width: 100%;
+    margin: 24px 0;
+    border-top: solid 2px var(--Red_100);
+}
+
+.section__total {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.total__label {
+    font-size: 16px;
+    color: var(--Brown_400);
+}
+
+.total__price {
+    font-size: 28px;
+    color: var(--Brown_950);
+    font-weight: 700;
+}
+
+.total__right {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    justify-content: end;
+}
+
+.total__percent {
+    color: var(--Brown_950);
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.total__sub-label {
+    color: var(--Brown_400);
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.attribution {
+    margin-top: 12px;
+}
+
+/* Responsive for PC Screen */
+@media(min-width: 740px) {
+    body {
+        background-color: var(--Red_100);
+    }
+    #main {
+        width: 540px;
+        padding: 0;
+    }
+    /* <!-- Header --> - PC */
+    .main__header {
+        height: 124px;
+        padding: 34px;
+    }
+    .header__number {
+        margin-top: 12px;
+        font-size: 30px;
+        font-weight: 700;
+    }
+
+    /* <!-- Section --> - PC */
+    .main__section {
+        margin-bottom: 12px;
+        padding: 34px;
+    }
+
+    .section__spending {
+        font-size: 30px;
+    }
+
+    /* <!-- Total in month --> - PC */
+    .total__left {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .total__price {
+        font-size: 42px;
+    }
+}
